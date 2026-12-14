@@ -2,17 +2,17 @@
 
 一个带倒计时、图片附件、事项分组和手机独立版的浮光备忘录。
 
-> v6.3.1 修复极限下标自动补齐并置底，以及彩色文字附近换色后新输入仍继承旧颜色的问题；继续保留粘贴空行压缩、快捷签到、数学符号优化和纪念邮件。
+> v6.5.3 修复复杂公式粘贴后的花括号、矩阵换行、上下标和长公式裁切问题；继续保留今日学习台、全局搜索、公式库、知识图谱、专注计时、完整备份和好友共学。
 
 未定事项不再与任务型、事件型和定期型并列，也不会出现在普通事项主列表、分组目录或搜索结果中。点击“未定事项”后可集中新增、查看和编辑；长按拖动时会显示实时让位、缩放和阴影反馈。
 
 ## 手机版下载选择
 
 扫描浮光“手机版下载”中的固定二维码，或直接打开
-[Gitee 最新版本页](https://gitee.com/mrwhite1037/buaa-memo-widget/releases/latest)，
+[GitHub 最新版本页](https://github.com/MrWhite-Bai/buaa-memo-widget/releases/latest) 或 [Gitee 最新版本页](https://gitee.com/mrwhite1037/buaa-memo-widget/releases/latest)，
 无需登录或实名认证。请根据自己的手机选择：
 
-- **安卓手机：** 下载 `BUAA-Memo-Android-v6.3.1.apk`，允许系统安装未知来源应用，安装后直接使用。
+- **安卓手机：** 下载 `BUAA-Memo-Android-v6.5.3.apk`，允许系统安装未知来源应用，安装后直接使用。
 - **iPhone / iPad：** 使用 Safari 打开
   [BUAA浮光在线版](https://mrwhite-bai.github.io/buaa-memo-widget/)，
   点击“分享 → 添加到主屏幕”，再从主屏幕打开即可使用。
@@ -23,15 +23,15 @@ Gitee 作为国内直连主入口，GitHub 作为最新版本备用来源；
 
 ## 下载
 
-- [Windows 完整版](https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.3.1/BUAA-Memo-Windows-v6.3.1.zip)
-- [macOS 浏览器版](https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.3.1/BUAA-Memo-macOS-v6.3.1.zip)
-- [Android APK](https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.3.1/BUAA-Memo-Android-v6.3.1.apk)
-- [手机离线版 HTML](https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.3.1/BUAA-Memo-Offline.html)
-- [版本更新清单](https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.3.1/update-manifest.json)
-- [iOS Xcode 工程](https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.3.1/BUAA-Memo-iOS-v6.3.1-source.zip)
+- [Windows 完整版](https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-Windows-v6.5.3.zip)
+- [macOS 浏览器版](https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-macOS-v6.5.3.zip)
+- [Android APK](https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-Android-v6.5.3.apk)
+- [手机离线版 HTML](https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-Offline.html)
+- [版本更新清单](https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.3/update-manifest.json)
+- [iOS Xcode 工程](https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-iOS-v6.5.3-source.zip)
 - [iOS PWA 在线版](https://mrwhite-bai.github.io/buaa-memo-widget/)
-- [iOS PWA 静态包](https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.3.1/BUAA-Memo-iOS-PWA-v6.3.1.zip)
-- [GitHub Pages PWA 发布包](https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.3.1/BUAA-Memo-PWA-GitHubPages-v6.3.1.zip)
+- [iOS PWA 静态包](https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-iOS-PWA-v6.5.3.zip)
+- [GitHub Pages PWA 发布包](https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-PWA-GitHubPages-v6.5.3.zip)
 
 #### iOS 版当前限制
 
@@ -237,7 +237,24 @@ Intent 或让 App 持续在后台提供局域网同步服务。
 
 ## 当前版本
 
-v6.3.1
+v6.5.3
+
+- 自动修复丢失反斜杠的 `\left\{...\right\}`、集合列表花括号和集合构造写法。
+- 自动修复 `subarray` 与矩阵丢失的行分隔符，并压缩误生成的四反斜杠换行。
+- 自动补齐矩阵元素、张量指标和矩阵维数缺失的下标下划线。
+- 清理上标开头误复制的逗号，同时保留合法的逗号指数写法。
+- 长公式预览与札记正文从左侧完整开始单行显示，并支持横向滚动，不再裁掉两端。
+- 普通分式、上下标、矩阵参数等正常分组保持不变。
+
+### 6.5.2 历史内容
+
+- 修复外部集合公式只写普通花括号时，数学预览不显示花括号的问题。
+- 自动识别 `{x\mid Ax=\lambda x}` 等集合构造写作，并转换为可见且自动缩放的 `\left\{...\right\}`。
+- 自动修复覆盖公式预览、插入正文、直接粘贴公式、札记标题、章节标题、目录标题和分组标题。
+- LaTeX 快捷栏新增“集合花括号”，并补充花括号书写说明。
+- 修复 LaTeX 快捷按钮插入片段中的重复反斜杠。
+
+### 6.4.0 历史内容
 
 - 接入每小时动态公测礼包兑换码，跨小时后自动失效。
 - App 只保存兑换码不可逆哈希，不包含生成密钥。

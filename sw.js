@@ -1,4 +1,4 @@
-const CACHE_NAME = "buaa-memo-cloud-20261120201047";
+const CACHE_NAME = "buaa-memo-cloud-20261214204442";
 const ASSETS = [
   "./",
   "./index.html",

@@ -1,45 +1,47 @@
 {
-  "version": "6.5.1",
-  "published_at": "2026-11-20",
+  "version": "6.5.3",
+  "published_at": "2026-12-14",
   "notes": [
-    "Android 的札记 PDF 改由系统 PdfRenderer 原生阅读页渲染，翻页、缩放和触摸操作不再占用 WebView 主线程。",
-    "iOS 继续使用内置 Quick Look；HTTPS 网页与 PWA 使用独立 PDF Worker 解析，单文件离线版保留主线程兼容回退。",
-    "PDF 画布限制设备像素超采样和最大缩放倍率，减少高分辨率页面造成的持续内存占用与掉帧。",
-    "修复在 `file://` WebView 中创建 Blob Worker 导致 PDF 一直停留在载入状态的问题。",
-    "Android 版本提升至 versionCode 203，iOS build 提升至 593。"
+    "修复从外部复制的公式丢失 `\\left\\{`、`\\right\\}` 反斜杠后只显示红色原始 LaTeX 的问题。",
+    "自动修复 `subarray` 与矩阵丢失的行分隔符，并把意外生成的四个反斜杠压缩为标准的 `\\\\`。",
+    "自动恢复 `\\mathrm{span}{\\alpha_1,\\alpha_2}` 等集合列表的可见花括号，普通分式、上下标、矩阵参数等分组保持不变。",
+    "自动补齐矩阵元素、张量指标和矩阵维数缺失的下标下划线，例如 `a{ii}`、`(A){ii}`、`{n\\times m}`。",
+    "清理上标开头误复制的逗号（如 `^{,T}`），同时保留 `^{i,j}` 等合法写法。",
+    "长公式预览和札记正文改为从左侧完整开始单行显示并支持横向滚动，不再居中裁掉左右两端或在公式内部折行。",
+    "Android 版本提升至 versionCode 205，iOS build 提升至 595。"
   ],
   "desktop": {
-    "patch_url": "https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.5.1/BUAA-Memo-6.5.1-app-patch.zip",
-    "sha256": "8bf878794f8436bc5c16914c726b7bcd46e57060e161c9178147fde5dc7802c7",
-    "size": 91832526
+    "patch_url": "https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-6.5.3-app-patch.zip",
+    "sha256": "d85bb271ac3915fbe4d21adb83b887e6869e02025e46c52c382af023643447e2",
+    "size": 93218792
   },
   "mobile": {
-    "version": "6.5.1",
-    "offline_html_url": "https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.5.1/BUAA-Memo-Offline.html",
-    "sha256": "4569f88c44f8135a220b562db625248b3fceaa9c4bd93e83b9053a5b1181a8be",
-    "size": 49558267
+    "version": "6.5.3",
+    "offline_html_url": "https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-Offline.html",
+    "sha256": "45b87d1b169b2c5f118843150ad65ca19e0650ecd0245b9f62b3caf5eb9debc1",
+    "size": 49569667
   },
   "android": {
-    "apk_url": "https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.5.1/BUAA-Memo-Android-v6.5.1.apk",
-    "sha256": "66363d3b2f870defb19d322feb9dd01a66a5a68c7013776e8cb6b0783ff5a375",
-    "size": 36651222
+    "apk_url": "https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-Android-v6.5.3.apk",
+    "sha256": "14e7cb5490d78a6295d105c6aeb226009b06ed879776ad1930eff9e642100a08",
+    "size": 36655318
   },
   "macos": {
-    "package_url": "https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.5.1/BUAA-Memo-macOS-v6.5.1.zip",
-    "sha256": "4574dac03178b07fdab794458493f878c80d12a7388bde76f031e4dbd5b518af",
-    "size": 74251156,
+    "package_url": "https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-macOS-v6.5.3.zip",
+    "sha256": "855fc63700ce2063697899defcd041912d09188cea71eb1ed1e30f80b49e9391",
+    "size": 74253725,
     "note": "解压后双击 BUAA浮光.app；首次打开如被 macOS 拦截，请右键选择“打开”。"
   },
   "ios": {
-    "source_url": "https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.5.1/BUAA-Memo-iOS-v6.5.1-source.zip",
-    "sha256": "60d7081cb7381081bcd73815818eff4c86f963448b8425451674704e48a4c3aa",
-    "size": 39428895,
+    "source_url": "https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-iOS-v6.5.3-source.zip",
+    "sha256": "d4a4d8e4f40f4ba6073dc488e5d0aaa996e1b3691ce277f823d2e7220d038976",
+    "size": 39432984,
     "note": "需在 macOS 上使用 Xcode 签名后安装。"
   },
   "ios_pwa": {
-    "package_url": "https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.5.1/BUAA-Memo-iOS-PWA-v6.5.1.zip",
-    "sha256": "beabd07c8c21cc94d10847d6903a643acaf43a577d8c98d12e40e7b0354aa56c",
-    "size": 37376621,
+    "package_url": "https://github.com/MrWhite-Bai/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-iOS-PWA-v6.5.3.zip",
+    "sha256": "50663a30d223791c4d494ba36c0f26829d339f4e23afe13d1342f4c509228b29",
+    "size": 37384044,
     "note": "上传到任意 HTTPS 静态站点后，从 Safari 添加到主屏幕。"
   }
 }

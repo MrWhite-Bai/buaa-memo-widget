@@ -81,3 +81,10 @@ Icons made by Lorc, Delapouite, Caro Asercion and Skoll.
 - `duo-shadows-v640.svg`：`two-shadows`，Lorc
 
 许可证仍为 Creative Commons Attribution 3.0（CC BY 3.0）。
+
+## v6.5.4 新成就专属图标
+
+- `renewal-sunrise-v654.svg`：`sunrise`，Lorc（“万象更新”高级成就勋章）
+  - 来源：Iconify Game Icons 接口 `https://api.iconify.design/game-icons/sunrise.svg`
+  - 原项目：https://github.com/game-icons/icons
+  - 许可证：Creative Commons Attribution 3.0（CC BY 3.0）

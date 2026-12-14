@@ -1,4 +1,4 @@
-const CACHE_NAME = "buaa-memo-cloud-20261214204442";
+const CACHE_NAME = "buaa-memo-cloud-20261214222833";
 const ASSETS = [
   "./",
   "./index.html",
@@ -117,6 +117,7 @@ const ASSETS = [
   "./assets/badge-art/unique/photo-camera.svg",
   "./assets/badge-art/unique/portal-constellation.svg",
   "./assets/badge-art/unique/reconnect-chain-v640.svg",
+  "./assets/badge-art/unique/renewal-sunrise-v654.svg",
   "./assets/badge-art/unique/restore-sailboat-v640.svg",
   "./assets/badge-art/unique/review-leaf-v640.svg",
   "./assets/badge-art/unique/sands-of-time.svg",

@@ -1,47 +1,46 @@
 {
-  "version": "6.5.3",
+  "version": "6.5.4",
   "published_at": "2026-12-14",
   "notes": [
-    "修复从外部复制的公式丢失 `\\left\\{`、`\\right\\}` 反斜杠后只显示红色原始 LaTeX 的问题。",
-    "自动修复 `subarray` 与矩阵丢失的行分隔符，并把意外生成的四个反斜杠压缩为标准的 `\\\\`。",
-    "自动恢复 `\\mathrm{span}{\\alpha_1,\\alpha_2}` 等集合列表的可见花括号，普通分式、上下标、矩阵参数等分组保持不变。",
-    "自动补齐矩阵元素、张量指标和矩阵维数缺失的下标下划线，例如 `a{ii}`、`(A){ii}`、`{n\\times m}`。",
-    "清理上标开头误复制的逗号（如 `^{,T}`），同时保留 `^{i,j}` 等合法写法。",
-    "长公式预览和札记正文改为从左侧完整开始单行显示并支持横向滚动，不再居中裁掉左右两端或在公式内部折行。",
-    "Android 版本提升至 versionCode 205，iOS build 提升至 595。"
+    "修复矩阵公式复制时连续反斜杠被过度压缩的问题：`\\\\` 换行后紧跟 `\\frac23` 等命令时，不再误把命令反斜杠压掉导致显示为斜体 `frac23`。",
+    "自动修复双写或转义矩阵中行首丢失反斜杠的 `\\frac`、`\\sqrt`、`\\text`、`\\operatorname`、`\\left` 和希腊字母等命令；普通行换行仍保持 `\\\\`，合法的三反斜杠结构不再被改写。",
+    "新增高级成就“万象更新”：累计完成 3 / 10 / 25 次浮光版本更新，分别解锁初级、中级、高级阶段并自动发放奖励。",
+    "新增“晨曦流转”动态勋章：采用 Game Icons `sunrise`（Lorc，CC BY 3.0）素材，包含旋转晨曦光环、呼吸辉光、扫光、日出浮动与星环粒子。",
+    "版本更新次数仅在应用实际以更高版本号启动时累计；同一版本重复打开、重复检查更新、下载未安装以及降级后再升回均不重复计数，累计次数随学习统计一起备份和恢复。",
+    "Android 版本提升至 versionCode 206，iOS build 提升至 596。"
   ],
   "desktop": {
-    "patch_url": "https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-6.5.3-app-patch.zip",
-    "sha256": "d85bb271ac3915fbe4d21adb83b887e6869e02025e46c52c382af023643447e2",
-    "size": 93218792
+    "patch_url": "https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.4/BUAA-Memo-6.5.4-app-patch.zip",
+    "sha256": "daef65aa240b263e2d91ba081df2cc82b836dc3e551a1be5b59b4c68e5510424",
+    "size": 91846476
   },
   "mobile": {
-    "version": "6.5.3",
-    "offline_html_url": "https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-Offline.html",
-    "sha256": "45b87d1b169b2c5f118843150ad65ca19e0650ecd0245b9f62b3caf5eb9debc1",
-    "size": 49569667
+    "version": "6.5.4",
+    "offline_html_url": "https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.4/BUAA-Memo-Offline.html",
+    "sha256": "da481c34fb539e9b008e674ddab5dc839e138ef9a1c2186e6f44b2513ab5f99c",
+    "size": 49584488
   },
   "android": {
-    "apk_url": "https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-Android-v6.5.3.apk",
-    "sha256": "14e7cb5490d78a6295d105c6aeb226009b06ed879776ad1930eff9e642100a08",
-    "size": 36655318
+    "apk_url": "https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.4/BUAA-Memo-Android-v6.5.4.apk",
+    "sha256": "18854a5584b67716d114dc99c19b068baa54d52e93a73d04ccbc671484b829d9",
+    "size": 36663611
   },
   "macos": {
-    "package_url": "https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-macOS-v6.5.3.zip",
-    "sha256": "855fc63700ce2063697899defcd041912d09188cea71eb1ed1e30f80b49e9391",
-    "size": 74253725,
+    "package_url": "https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.4/BUAA-Memo-macOS-v6.5.4.zip",
+    "sha256": "b1a1dc7cbb29291235dcd0fc98931a6c859f72015469218fecb4352a24b0a71f",
+    "size": 74257476,
     "note": "解压后双击 BUAA浮光.app；首次打开如被 macOS 拦截，请右键选择“打开”。"
   },
   "ios": {
-    "source_url": "https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-iOS-v6.5.3-source.zip",
-    "sha256": "d4a4d8e4f40f4ba6073dc488e5d0aaa996e1b3691ce277f823d2e7220d038976",
-    "size": 39432984,
+    "source_url": "https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.4/BUAA-Memo-iOS-v6.5.4-source.zip",
+    "sha256": "df043199b7a590cd2b563a9a00bcfad2364740bef790a7c8954f378e0e79cb4f",
+    "size": 39437449,
     "note": "需在 macOS 上使用 Xcode 签名后安装。"
   },
   "ios_pwa": {
-    "package_url": "https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.3/BUAA-Memo-iOS-PWA-v6.5.3.zip",
-    "sha256": "50663a30d223791c4d494ba36c0f26829d339f4e23afe13d1342f4c509228b29",
-    "size": 37384044,
+    "package_url": "https://gitee.com/mrwhite1037/buaa-memo-widget/releases/download/v6.5.4/BUAA-Memo-iOS-PWA-v6.5.4.zip",
+    "sha256": "12bcbd0850c6694af97ba36c5c579c9a4b3f4dbae02049d4da645a9b0543384f",
+    "size": 37391595,
     "note": "上传到任意 HTTPS 静态站点后，从 Safari 添加到主屏幕。"
   }
 }
